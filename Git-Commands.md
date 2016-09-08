@@ -1,4 +1,4 @@
-git clone "..."
+git clone "..." \n
 git add --all
 git commit -m "..."
 git push -u origin master
