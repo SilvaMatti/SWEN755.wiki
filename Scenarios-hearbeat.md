@@ -1,9 +1,9 @@
 1.
 Source: random event.
-Stimulus: casues a camera to stop.
+Stimulus: casues a sensor to stop.
 Artifact: Sensor processing unit.
 Environment:while car is parking.
-Response: detect camera blackout, stop the car, and warn driver (audio, dashboard) to switch to manual mode
+Response: detect sensor blackout, stop the car, and warn driver (audio, dashboard) to switch to manual mode
 Response measure:car brakes completely after 3 seconds of not receiving heartbeat.
 
 2.
