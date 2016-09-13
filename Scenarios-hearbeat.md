@@ -43,9 +43,9 @@ Response measure: miss rate
 
 
 **Security**
-Source: 
-Stimulus:
-Artifact:
+Source: External to the system
+Stimulus: Reduce availability to system services
+Artifact: System services
 Environment:
 Response:
 Response measure:
