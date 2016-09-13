@@ -46,7 +46,7 @@ Response measure: miss rate
 Source: External to the system
 Stimulus: Reduce availability to system services
 Artifact: System services
-Environment:
-Response:
-Response measure:
+Environment: connected
+Response: block access to services
+Response measure: extent to which data services have been denied
 
