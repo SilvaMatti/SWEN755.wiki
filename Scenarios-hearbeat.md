@@ -33,7 +33,7 @@ Environment: Runtime
 Response:become familiar with the system warning procedure and feel comfortable
 Response measure: gain of user knowledge
 
-Performance
+**Performance**
 Source: one of the parking sensor (front, rear, blind spot) is down 
 Stimulus: periodic events
 Artifact: parking sensors
