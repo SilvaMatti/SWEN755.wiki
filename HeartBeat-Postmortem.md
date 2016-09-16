@@ -1,6 +1,6 @@
 
 ## Choice of project
-We chose the system "Self Driving Car". As we searched different systems we found this system more intuitive to understand, especially as we are implementing the architectural tactics for the first time, we simply didn't want to have context wrong and get lost in it, which might have led to not focusing on the main target which is how to implement these tactics.
+We chose the system "Self Driving Car". As we explored various systems, we found this to be more interesting to understand. As we are implementing the architectural tactics for the first time, we didn't want to choose a skeptical or much complex domain and get lost in it.
 
 ## Choice of SubSystem
 In order to be more specific as the self driving car is a broad topic we had to implement a sub system or sub-functionality and we chose automatic parking sub-system. We are focusing on checking whether the system has all needed sensors available in order to perform the required task of parking.
